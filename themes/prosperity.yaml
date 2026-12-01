@@ -1,0 +1,50 @@
+# themes/prosperity.yaml
+# ------------------
+# Prosperity theme indicator list, owned by the Prosperity team (see CODEOWNERS).
+# Validated against schema/theme.schema.json by scripts/validate.py.
+# List order is display order: sectors, sub-categories (group, by first
+# appearance) and indicators. Each indicator: short_name (stable API id,
+# unique in this file), dataset_id (Data360 DATABASE_ID), indicator_id,
+# full_name, group (-> sub_category), direction, label, and optionally
+# sector_mean (default true; false keeps it out of its sector's average),
+# dimensions (the Data360 series to keep, e.g. UNIT_MEASURE: PT_GDP) and
+# most_recent (default false; true always uses the country's latest value,
+# e.g. the latest month, with no 80-country rule or >2010 average).
+# Keep the four sector names unchanged until the multi-theme app is live.
+sectors:
+  - name: Poverty and inequality
+    indicators:
+      - short_name: poverty_headcount_ratio_at_3_a_day
+        dataset_id: WB_WDI
+        indicator_id: WB_WDI_SI_POV_DDAY
+        full_name: Poverty headcount ratio at $3.00 a day (2021 PPP) (% of population)
+        group: Poverty and inequality
+        direction: lower_is_better
+        label: Poverty headcount ratio
+        most_recent: true
+      - short_name: bottom_40_income_consumption_share_or_growth
+        dataset_id: WB_WDI
+        indicator_id: WB_WDI_SI_SPR_PC40_ZG
+        full_name: Bottom 40 income/consumption share or growth
+        group: Poverty and inequality
+        direction: higher_is_better
+        label: Percent of population
+        most_recent: true
+      - short_name: gini_coefficient
+        dataset_id: WB_WDI
+        indicator_id: WB_WDI_SI_POV_GINI
+        full_name: Gini index
+        group: Poverty and inequality
+        direction: lower_is_better
+        label: Gini index [0-100] scale
+        most_recent: true
+  - name: Jobs
+    indicators:
+      - short_name: labor_force_participation_rate
+        dataset_id: WB_WDI
+        indicator_id: WB_WDI_SL_TLF_ACTI_ZS
+        full_name: Labor force participation rate, total (% of total population ages 15-64) (modeled ILO estimate)
+        group: Jobs
+        direction: higher_is_better
+        label: Labor force participation rate
+        most_recent: true
