@@ -12,3 +12,6 @@ themes:
   - id: infrastructure
     name: Infrastructure
     file: themes/infrastructure.yaml
+  - id: prosperity
+    name: Prosperity
+    file: themes/prosperity.yaml
