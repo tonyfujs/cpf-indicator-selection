@@ -1,0 +1,103 @@
+# themes/people.yaml
+# ------------------
+# People theme indicator list, owned by the People team (see CODEOWNERS).
+# Validated against schema/theme.schema.json by scripts/validate.py.
+# List order is display order: sectors, sub-categories (group, by first
+# appearance) and indicators. Each indicator: short_name (stable API id,
+# unique in this file), dataset_id (Data360 DATABASE_ID), indicator_id,
+# full_name, group (-> sub_category), direction, label, and optionally
+# sector_mean (default true; false keeps it out of its sector's average),
+# dimensions (the Data360 series to keep, e.g. UNIT_MEASURE: PT_GDP) and
+# most_recent (default false; true always uses the country's latest value,
+# e.g. the latest month, with no 80-country rule or >2010 average).
+# Keep the four sector names unchanged until the multi-theme app is live.
+sectors:
+  - name: People
+    indicators:
+      - short_name: human_capital_index
+        dataset_id: WB_WDI
+        indicator_id: HD_HCIP_OVRL_TO
+        full_name: Human capital index plus
+        group: Human capital (HCI+)
+        direction: higher_is_better
+        label: Human capital index plus
+        most_recent: true
+      - short_name: stunting_height_for_age
+        dataset_id: WB_WDI
+        indicator_id: WB_WDI_SH_STA_STNT_ZS
+        full_name: Prevalence of stunting, height for age (% of children under 5)
+        group: Scorecard People
+        direction: lower_is_better
+        label: Stunting (height for age)
+      - short_name: youth_neet
+        dataset_id: WB_WDI
+        indicator_id: WB_WDI_SL_UEM_NEET_ZS
+        full_name: Youth not in education, employment or training (NEET), total (% of youth population)
+        group: Scorecard People
+        direction: lower_is_better
+        label: Youth NEET
+        dimensions:
+          SEX: _T
+      - short_name: youth_neet_female
+        dataset_id: WB_WDI
+        indicator_id: WB_WDI_SL_UEM_NEET_FE_ZS
+        full_name: Share of youth not in education, employment or training, female (% of female youth population)
+        group: Scorecard People
+        direction: lower_is_better
+        label: Youth NEET (Female)
+      - short_name: youth_neet_male
+        dataset_id: WB_WDI
+        indicator_id: WB_WDI_SL_UEM_NEET_MA_ZS
+        full_name: Share of youth not in education, employment or training, male (% of male youth population)
+        group: Scorecard People
+        direction: lower_is_better
+        label: Youth NEET (Male)
+      - short_name: learning_poverty
+        dataset_id: WB_WDI
+        indicator_id: WB_WDI_SE_LPV_PRIM
+        full_name: Learning poverty - children at end-of-primary age below minimum reading proficiency, adjusted for out-of-school children (%)
+        group: Scorecard People
+        direction: lower_is_better
+        label: Learning Poverty
+      - short_name: social_protection_coverage_poorest
+        dataset_id: WB_CSC
+        indicator_id: WB_CSC_PER_ALLSP_COV_Q1_TOT
+        full_name: Coverage of social protection and labor programs in poorest quintile (% of population)
+        group: Scorecard People
+        direction: higher_is_better
+        label: Social Protection Coverage (Poorest Quintile)
+      - short_name: uhc_coverage
+        dataset_id: WB_CSC
+        indicator_id: WB_CSC_SH_UHC_SRVS_CV_XD
+        full_name: UHC service coverage index (0–100)
+        group: Scorecard People
+        direction: higher_is_better
+        label: UHC Coverage
+      - short_name: labor_force_participation_female
+        dataset_id: WB_WDI
+        indicator_id: WB_WDI_SL_TLF_CACT_FE_ZS
+        full_name: Female labor force participation rate (% of female population ages 15+, modeled ILO estimate)
+        group: Jobs
+        direction: higher_is_better
+        label: Female Labor Force Participation
+      - short_name: mortality_rate_infant
+        dataset_id: WB_WDI
+        indicator_id: WB_WDI_SH_DYN_MORT
+        full_name: Mortality rate, under-5 (per 1,000 live births)
+        group: Health
+        direction: lower_is_better
+        label: Mortality Rate, under-5
+      - short_name: mortality_rate_disease
+        dataset_id: WB_WDI
+        indicator_id: WB_WDI_SH_DYN_NCOM_ZS
+        full_name: Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70 (%)
+        group: Health
+        direction: lower_is_better
+        label: Mortality rate from CVD, cancer, diabetes or CRD (ages 30–70)
+      - short_name: mortality_rate_disease
+        dataset_id: WB_WDI
+        indicator_id: WB_WDI_SH_XPD_OOPC_CH_ZS
+        full_name: Out-of-pocket expenditure (% of current health expenditure)
+        group: Health
+        direction: lower_is_better
+        label: Out-of-Pocket Expenditure

@@ -15,3 +15,6 @@ themes:
   - id: prosperity
     name: Prosperity
     file: themes/prosperity.yaml
+  - id: planet
+    name: Planet
+    file: themes/planet.yaml
