@@ -94,7 +94,7 @@ sectors:
         group: Health
         direction: lower_is_better
         label: Mortality rate from CVD, cancer, diabetes or CRD (ages 30–70)
-      - short_name: mortality_rate_disease
+      - short_name: out_of_pocket_expenditure
         dataset_id: WB_WDI
         indicator_id: WB_WDI_SH_XPD_OOPC_CH_ZS
         full_name: Out-of-pocket expenditure (% of current health expenditure)
