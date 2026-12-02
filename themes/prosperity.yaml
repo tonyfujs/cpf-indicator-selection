@@ -137,6 +137,10 @@ sectors:
         direction: higher_is_better
         label: Real annual labor productivity growth (%)
         most_recent: true
+        dimensions:
+          COMP_BREAKDOWN_1: _T
+          COMP_BREAKDOWN_2: _T
+          COMP_BREAKDOWN_3: _T
       - short_name: foreign_direct_investment
         dataset_id: WB_IDS
         indicator_id: WB_IDS_BX_KLT_DINV_CD_DT
