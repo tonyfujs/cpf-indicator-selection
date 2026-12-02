@@ -16,7 +16,7 @@ sectors:
     indicators:
       - short_name: human_capital_index
         dataset_id: WB_WDI
-        indicator_id: HD_HCIP_OVRL_TO
+        indicator_id: WB_WDI_HD_HCIP_OVRL_TO
         full_name: Human capital index plus
         group: Human capital (HCI+)
         direction: higher_is_better
