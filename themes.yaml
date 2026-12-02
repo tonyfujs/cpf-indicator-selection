@@ -15,3 +15,6 @@ themes:
   - id: prosperity
     name: Prosperity
     file: themes/prosperity.yaml
+  - id: people
+    name: People
+    file: themes/people.yaml
