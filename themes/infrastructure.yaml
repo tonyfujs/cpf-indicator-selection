@@ -130,7 +130,8 @@ sectors:
         direction: higher_is_better
         label: Airport connectivity
         dimensions:
-          COMP_BREAKDOWN_1: WEF_TTDI_SCR
+          # COMP_BREAKDOWN_1: WEF_TTDI_SCR
+          UNIT_MEASURE: SCORE
       - short_name: liner_shipping_connectivity
         dataset_id: UNCTAD_LSC
         indicator_id: UNCTAD_LSC_INDEX
