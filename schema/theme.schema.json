@@ -56,7 +56,12 @@
             "URBANISATION": { "$ref": "#/$defs/text" },
             "COMP_BREAKDOWN_1": { "$ref": "#/$defs/text" },
             "COMP_BREAKDOWN_2": { "$ref": "#/$defs/text" },
-            "COMP_BREAKDOWN_3": { "$ref": "#/$defs/text" }
+            "COMP_BREAKDOWN_3": { "$ref": "#/$defs/text" },
+            "POVERTY_LINE": { "$ref": "#/$defs/text" },
+            "URBANIZATION": { "$ref": "#/$defs/text" },
+            "WELFARE_TYPE": { "$ref": "#/$defs/text" },
+            "VINTAGE": { "$ref": "#/$defs/text" },
+            "PRICE_BASIS": { "$ref": "#/$defs/text" }
           }
         },
         "most_recent": {
