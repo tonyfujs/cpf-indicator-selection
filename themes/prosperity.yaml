@@ -24,7 +24,7 @@ sectors:
         label: Poverty headcount rate (% of population)
         most_recent: true
         dimensions:
-          URBANIZATION: _T
+          URBANISATION: _T
           WELFARE_TYPE: CI
           POVERTY_LINE: L3_0
       - short_name: bottom_40_income_consumption_share_or_growth
