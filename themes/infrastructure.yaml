@@ -16,7 +16,7 @@
 # series (units or breakdowns). Each note names the series wanted, selected
 # with dimensions; cpf-data360-sync skips a multi-series indicator without.
 sectors:
-  - name: Energy & Extractives
+  - name: Energy
     indicators:
       # Not in Data360 yet (TBD in the source sheet), Availability,
       # higher_is_better: Enrg_Gen_Capacity, Enrg_TD_Length.
@@ -27,6 +27,13 @@ sectors:
         group: Availability
         direction: higher_is_better
         label: Access to electricity
+      - short_name: access_to_clean_fuels_cooking
+        dataset_id: WB_WDI
+        indicator_id: WB_WDI_EG_CFT_ACCS_ZS
+        full_name: Access to clean fuels and technologies for cooking (% of population)
+        group: Availability
+        direction: higher_is_better
+        label: Access to clean fuels and technologies for cooking
       - short_name: firms_with_electrical_outages
         dataset_id: WB_WDI
         indicator_id: WB_WDI_IC_ELC_OUTG_ZS
@@ -171,6 +178,16 @@ sectors:
         dimensions:
           COMP_BREAKDOWN_1: WB_LPI_INF
           COMP_BREAKDOWN_2: WB_LPI_SC
+      # Private participation
+      - short_name: private_sector_participation_transport
+        dataset_id: WB_PPI
+        indicator_id: PSD_PPI_TRN_INV
+        full_name: Private sector participation in Transport Sector
+        group: Private participation
+        direction: higher_is_better
+        label: Private sector participation in Transport Sector
+        dimensions:
+          UNIT_MEASURE: PT_GDP
   - name: Urban, Resilience and Land
     indicators:
       - short_name: urban_population_pct
@@ -187,6 +204,13 @@ sectors:
         group: Urban
         direction: higher_is_better
         label: Urban population growth
+      - short_name: population_living_in_slums
+        dataset_id: WB_WDI
+        indicator_id: WB_WDI_EN_POP_SLUM_UR_ZS
+        full_name: Population living in slums (% of urban population)
+        group: Urban
+        direction: lower_is_better
+        label: Population living in slums
       # Multi-series: COMP_BREAKDOWN_1 _T and 7 loss types. Wanted: _T.
       - short_name: damaged_dwellings_from_disasters
         dataset_id: UNDRR_SFM
