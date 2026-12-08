@@ -71,7 +71,7 @@ sectors:
         group: Jobs
         direction: higher_is_better
         label: Off-Farm Employment Share
-  - name: Climate change
+  - name: Climate
     indicators:
       - short_name: consecutive_dry_days
         dataset_id: WB_CCKP
