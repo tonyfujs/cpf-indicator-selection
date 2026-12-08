@@ -50,7 +50,7 @@ def test_only_total_ghg_emissions_is_out_of_the_sector_mean():
 def test_planet_keeps_its_four_sector_names():
     planet = _load("themes/planet.yaml")
     assert [s["name"] for s in planet["sectors"]] == [
-        "Agriculture", "Climate change", "Environment", "Water",
+        "Agriculture", "Climate", "Environment", "Water",
     ]
 
 
