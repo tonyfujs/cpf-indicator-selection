@@ -21,7 +21,7 @@ sectors:
         full_name: Poverty Headcount Rate
         group: Poverty and inequality
         direction: lower_is_better
-        label: Poverty headcount rate
+        label: Poverty headcount
         most_recent: true
         dimensions:
           URBANIZATION: _T
@@ -49,7 +49,7 @@ sectors:
         full_name: Poverty headcount ratio at $3.00 a day (2021 PPP) (% of population)
         group: Poverty and inequality
         direction: lower_is_better
-        label: Extreme Poverty Rate
+        label: Extreme poverty
         most_recent: true
   - name: Macroeconomy
     indicators:
@@ -119,7 +119,7 @@ sectors:
         full_name: GDP (annual % growth)
         group: Macroeconomy
         direction: higher_is_better
-        label: GDP (annual % growth)
+        label: GDP growth
         most_recent: true
       - short_name: inflation_rate
         dataset_id: WB_MPO

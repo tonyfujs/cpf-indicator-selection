@@ -22,7 +22,7 @@ sectors:
         full_name: Population coverage, at least 4G
         group: Availability
         direction: higher_is_better
-        label: Pop. coverage (4G+)
+        label: Population coverage (4G+)
         most_recent: true
       - short_name: fixed_broadband_penetration
         dataset_id: TG
@@ -46,7 +46,7 @@ sectors:
         full_name: Average Download Speed - Mobile Technologies
         group: Quality
         direction: higher_is_better
-        label: Mobile avg. download speed
+        label: Mobile average download speed
         most_recent: true
       - short_name: avg_download_speed_fixed
         dataset_id: OOKLA_ST
@@ -54,7 +54,7 @@ sectors:
         full_name: Average Download Speed - Fixed Technologies
         group: Quality
         direction: higher_is_better
-        label: Fixed avg. download speed
+        label: Fixed average download speed
         most_recent: true
       - short_name: international_bandwidth_per_capita
         dataset_id: ITU_DH
@@ -62,7 +62,7 @@ sectors:
         full_name: International bandwidth usage - per capita
         group: Quality
         direction: higher_is_better
-        label: Intern. bandwidth per capita
+        label: International bandwidth usage per capita
         most_recent: true
       - short_name: individuals_using_internet
         dataset_id: WB_WDI
@@ -147,7 +147,7 @@ sectors:
         full_name: Price of a low usage voice and data bundle (ITU)
         group: Data affordability
         direction: lower_is_better
-        label: Price low voice/data bundle
+        label: Price of a low usage voice and data bundle
         most_recent: true
         dimensions:
           UNIT_MEASURE: PPP
@@ -157,7 +157,7 @@ sectors:
         full_name: Price of data-only mobile broadband bundle (ITU)
         group: Data affordability
         direction: lower_is_better
-        label: Price data-only bundle
+        label: Price of data-only bundle
         most_recent: true
         dimensions:
           UNIT_MEASURE: PPP
@@ -167,20 +167,12 @@ sectors:
         full_name: Price of a fixed broadband basket 5GB (ITU)
         group: Data affordability
         direction: lower_is_better
-        label: Price fixed broadband 5GB
+        label: Price of a fixed broadband 5GB basket
         most_recent: true
         dimensions:
           UNIT_MEASURE: PPP
   - name: Ecosystem
     indicators:
-      - short_name: food_price_inflation
-        dataset_id: WB_ID4D
-        indicator_id: ID_DIG_AUTH_RM
-        full_name: Online digital identity
-        group: DPI & government services
-        direction: lower_is_better
-        label: Food price inflation
-        most_recent: true
       - short_name: made_received_digital_payment
         dataset_id: WB_FINDEX
         indicator_id: WB_FINDEX_G20_ANY
