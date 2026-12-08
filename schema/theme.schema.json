@@ -61,7 +61,9 @@
             "URBANIZATION": { "$ref": "#/$defs/text" },
             "WELFARE_TYPE": { "$ref": "#/$defs/text" },
             "VINTAGE": { "$ref": "#/$defs/text" },
-            "PRICE_BASIS": { "$ref": "#/$defs/text" }
+            "PRICE_BASIS": { "$ref": "#/$defs/text" },
+            "REVENUE_CATEGORY": { "$ref": "#/$defs/text" },
+            "SECTOR": { "$ref": "#/$defs/text" }
           }
         },
         "most_recent": {

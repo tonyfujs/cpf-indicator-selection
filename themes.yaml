@@ -18,3 +18,6 @@ themes:
   - id: people
     name: People
     file: themes/people.yaml
+  - id: digital
+    name: Digital
+    file: themes/digital.yaml

@@ -12,7 +12,7 @@
 # e.g. the latest month, with no 80-country rule or >2010 average).
 # Keep the four sector names unchanged until the multi-theme app is live.
 sectors:
-  - name: Fiscal Policy and Growth
+  - name: Poverty and inequality
     indicators:
       # Poverty and inequality
       - short_name: poverty_headcount_rate
@@ -21,7 +21,7 @@ sectors:
         full_name: Poverty Headcount Rate
         group: Poverty and inequality
         direction: lower_is_better
-        label: Poverty headcount rate (% of population)
+        label: Poverty headcount rate
         most_recent: true
         dimensions:
           URBANIZATION: _T
@@ -33,7 +33,7 @@ sectors:
         full_name: Bottom 40 income/consumption share or growth
         group: Poverty and inequality
         direction: higher_is_better
-        label: Bottom 40 income/consumption share (% of population)
+        label: Bottom 40 income/consumption
         most_recent: true
       - short_name: gini_coefficient
         dataset_id: WB_WDI
@@ -41,7 +41,7 @@ sectors:
         full_name: Gini index
         group: Poverty and inequality
         direction: lower_is_better
-        label: Gini index ([0-100] scale)
+        label: Gini index
         most_recent: true
       - short_name: extreme_poverty_rate
         dataset_id: WB_WDI
@@ -49,8 +49,10 @@ sectors:
         full_name: Poverty headcount ratio at $3.00 a day (2021 PPP) (% of population)
         group: Poverty and inequality
         direction: lower_is_better
-        label: Extreme Poverty Rate (% of population)
+        label: Extreme Poverty Rate
         most_recent: true
+  - name: Macroeconomy
+    indicators:
       # Macroeconomy
       - short_name: gdp_per_capita_at_market_price
         dataset_id: WB_MPO
@@ -58,7 +60,7 @@ sectors:
         full_name: GDP per capita at Market Price
         group: Macroeconomy
         direction: higher_is_better
-        label: GDP per capita (Percentage change per annum)
+        label: GDP per capita
         most_recent: true
         dimensions:
           UNIT_MEASURE: PC_A
@@ -69,7 +71,7 @@ sectors:
         full_name: Goods and Non-Factor Services (GNFS) Exports
         group: Macroeconomy
         direction: higher_is_better
-        label: Goods and Non-Factor Services Exports (Percentage change per annum)
+        label: Goods and Non-Factor Services Exports
         most_recent: true
         dimensions:
           UNIT_MEASURE: PC_A
@@ -81,7 +83,7 @@ sectors:
         full_name: Industry, Value Added
         group: Macroeconomy
         direction: higher_is_better
-        label: Industry, Value Added (Percentage change per annum)
+        label: Industry, Value Added
         most_recent: true
         dimensions:
           UNIT_MEASURE: PC_A
@@ -93,7 +95,7 @@ sectors:
         full_name: Agriculture, Value Added
         group: Macroeconomy
         direction: higher_is_better
-        label: Agriculture, Value Added (Percentage change per annum)
+        label: Agriculture, Value Added
         most_recent: true
         dimensions:
           UNIT_MEASURE: PC_A
@@ -105,7 +107,7 @@ sectors:
         full_name: Services, Value Added
         group: Macroeconomy
         direction: higher_is_better
-        label: Services, Value Added (Percentage change per annum)
+        label: Services, Value Added
         most_recent: true
         dimensions:
           UNIT_MEASURE: PC_A
@@ -125,7 +127,7 @@ sectors:
         full_name: Inflation Rate
         group: Macroeconomy
         direction: lower_is_better
-        label: Inflation Rate (Percentage change per annum)
+        label: Inflation Rate
         most_recent: true
         dimensions:
           VINTAGE: V_AM2026
@@ -135,7 +137,7 @@ sectors:
         full_name: Real annual labor productivity growth (%)
         group: Macroeconomy
         direction: higher_is_better
-        label: Real annual labor productivity growth (%)
+        label: Labor productivity growth
         most_recent: true
         dimensions:
           COMP_BREAKDOWN_1: _T
@@ -147,7 +149,7 @@ sectors:
         full_name: Foreign direct investment, net inflows in reporting economy (DRS)
         group: Macroeconomy
         direction: higher_is_better
-        label: FDI inflows ($)
+        label: FDI inflows
         most_recent: true
       - short_name: gross_fixed_investment
         dataset_id: WB_MPO
@@ -155,7 +157,7 @@ sectors:
         full_name: Gross Fixed Investment
         group: Macroeconomy
         direction: higher_is_better
-        label: Gross Fixed Investment (Percentage change per annum)
+        label: Gross Fixed Investment
         most_recent: True
         dimensions:
           UNIT_MEASURE: PC_A
@@ -167,11 +169,13 @@ sectors:
         full_name: Current Account Balance
         group: Macroeconomy
         direction: higher_is_better
-        label: Current Account Balance (Percentage of GDP)
+        label: Current Account Balance
         most_recent: true
         dimensions:
           UNIT_MEASURE: PT_GDP
           VINTAGE: V_AM2026
+  - name: Fiscal
+    indicators:
       # Fiscal
       - short_name: general_government_debt
         dataset_id: WB_MPO
@@ -179,7 +183,7 @@ sectors:
         full_name: General Government Debt Stock
         group: Fiscal
         direction: lower_is_better
-        label: General Government Debt Stock (Percentage of GDP)
+        label: Government Debt Stock
         most_recent: true
         dimensions:
           UNIT_MEASURE: PT_GDP
@@ -190,7 +194,7 @@ sectors:
         full_name: Overall Fiscal Balance
         group: Fiscal
         direction: higher_is_better
-        label: Overall Fiscal Balance (Percentage of GDP)
+        label: Overall Fiscal Balance
         most_recent: true
         dimensions:
           UNIT_MEASURE: PT_GDP
@@ -201,7 +205,7 @@ sectors:
         full_name: Social protection, share of general government
         group: Fiscal
         direction: higher_is_better
-        label: Social protection, share of general government (%)
+        label: Social protection share
         most_recent: true
         dimensions:
           COMP_BREAKDOWN_1: IMF_FISCALDECENTRALIZATION_1C_LG
@@ -211,7 +215,7 @@ sectors:
         full_name: Total Expenditure
         group: Fiscal
         direction: higher_is_better
-        label: Total Expenditure (Millions)
+        label: Total Expenditure
         most_recent: true
         dimensions:
           VINTAGE: V_AM2026
@@ -221,7 +225,7 @@ sectors:
         full_name: Capital spending, share of general government
         group: Fiscal
         direction: higher_is_better
-        label: Capital spending, share of general government (%)
+        label: Capital spending share
         most_recent: true
         dimensions:
           COMP_BREAKDOWN_1: IMF_FISCALDECENTRALIZATION_1C_LG
@@ -231,19 +235,19 @@ sectors:
         full_name: Tax revenue
         group: Fiscal
         direction: higher_is_better
-        label: Tax revenue (Percentage of GDP)
+        label: Tax revenue
         most_recent: true
         dimensions:
           UNIT_MEASURE: PT_GDP
-          # REVENUE_CATEGORY: _T
-          # SECTOR: S13
+          REVENUE_CATEGORY: _T
+          SECTOR: S13
       - short_name: subsidies_share
         dataset_id: IMF_FISCALDECENTRALIZATION
         indicator_id: IMF_FISCALDECENTRALIZATION_SUBS
         full_name: Subsidies, share of general government
         group: Fiscal
         direction: higher_is_better
-        label: Subsidies, share of general government (%)
+        label: Subsidies share
         most_recent: true
         dimensions:
           COMP_BREAKDOWN_1: IMF_FISCALDECENTRALIZATION_1C_LG
@@ -253,7 +257,7 @@ sectors:
         full_name: Revenue, General government, Percent of GDP
         group: Fiscal
         direction: higher_is_better
-        label: General government revenue, Percent of GDP
+        label: General government revenue
         most_recent: true
       - short_name: primary_fiscal_balance
         dataset_id: WB_MPO
@@ -261,11 +265,13 @@ sectors:
         full_name: Primary Fiscal Balance
         group: Fiscal
         direction: higher_is_better
-        label: Primary Fiscal Balance (Percentage of GDP)
+        label: Primary Fiscal Balance
         most_recent: true
         dimensions:
           UNIT_MEASURE: PT_GDP
           VINTAGE: V_AM2026
+  - name: Jobs
+    indicators:
       # Jobs
       - short_name: employment_by_sector_agriculture
         dataset_id: WB_GS
@@ -273,7 +279,7 @@ sectors:
         full_name: Employment by sector, agriculture (%)
         group: Jobs
         direction: higher_is_better
-        label: Employment by sector, agriculture (%)
+        label: Employment agriculture
         most_recent: true
         dimensions:
           SEX: _T
@@ -284,7 +290,7 @@ sectors:
         full_name: Employment by sector, industry (%)
         group: Jobs
         direction: higher_is_better
-        label: Employment by sector, industry (%)
+        label: Employment industry
         most_recent: true
         dimensions:
           SEX: _T
@@ -295,7 +301,7 @@ sectors:
         full_name: Employment by sector, services (%)
         group: Jobs
         direction: higher_is_better
-        label: Employment by sector, services (%)
+        label: Employment services
         most_recent: true
         dimensions:
           SEX: _T
@@ -306,7 +312,7 @@ sectors:
         full_name: Employment to population ratio (%)
         group: Jobs
         direction: higher_is_better
-        label: Employment to population ratio (%)
+        label: Employment to population ratio
         most_recent: true
         dimensions:
           SEX: _T
@@ -318,7 +324,7 @@ sectors:
         full_name: Unemployment (%)
         group: Jobs
         direction: lower_is_better
-        label: Unemployment rate (%)
+        label: Unemployment rate
         most_recent: true
         dimensions:
           SEX: _T
@@ -330,7 +336,7 @@ sectors:
         full_name: Annual employment growth (%)
         group: Jobs
         direction: higher_is_better
-        label: Annual employment growth (%)
+        label: Annual employment growth
         most_recent: true
         dimensions:
           COMP_BREAKDOWN_1: _T
@@ -342,7 +348,7 @@ sectors:
         full_name: Labor force participation rate, total (% of total population ages 15+) (national estimate)
         group: Jobs
         direction: higher_is_better
-        label: Labor force participation rate, total (% of total population ages 15+) (national estimate)
+        label: Total labor force participation
         most_recent: true
       - short_name: youth_unemployment_rate
         dataset_id: WB_WDI
@@ -350,5 +356,5 @@ sectors:
         full_name: Unemployment, youth total (% of total labor force ages 15-24) (national estimate)
         group: Jobs
         direction: lower_is_better
-        label: Unemployment, youth total (% of total labor force ages 15-24) (national estimate)
+        label: Youth unemployment rate
         most_recent: true
