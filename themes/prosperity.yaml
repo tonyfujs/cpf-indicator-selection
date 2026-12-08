@@ -239,8 +239,8 @@ sectors:
         most_recent: true
         dimensions:
           UNIT_MEASURE: PT_GDP
-          # REVENUE_CATEGORY: _T
-          # SECTOR: S13
+          REVENUE_CATEGORY: _T
+          SECTOR: S13
       - short_name: subsidies_share
         dataset_id: IMF_FISCALDECENTRALIZATION
         indicator_id: IMF_FISCALDECENTRALIZATION_SUBS
