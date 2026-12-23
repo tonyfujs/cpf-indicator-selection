@@ -10,7 +10,4 @@
 /.github/             @WB-DECIS/cpf-platform
 
 # One line per theme file, owned by that theme's team.
-/themes/planet.yaml   @WB-DECIS/planet-team
-/themes/infrastructure.yaml   @WB-DECIS/infrastructure-team
-/themes/prosperity.yaml   @WB-DECIS/prosperity-team
-/themes/people.yaml   @WB-DECIS/people-team
+/themes/digital.yaml   @WB-DECIS/digital-team
